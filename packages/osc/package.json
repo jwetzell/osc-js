@@ -33,7 +33,7 @@
   "devDependencies": {
     "@types/node": "26.6.6",
     "rimraf": "6.1.4",
-    "tsdown": "0.23.7"
+    "tsdown": "0.23.8"
   },
   "main": "./dist/index.cjs",
   "module": "./dist/index.mjs"
