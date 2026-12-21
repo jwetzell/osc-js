@@ -32,7 +32,7 @@
   "license": "MIT",
   "devDependencies": {
     "@types/node": "26.6.11",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.6",
     "tsdown": "0.23.8"
   },
   "main": "./dist/index.cjs",
